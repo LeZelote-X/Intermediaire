@@ -362,7 +362,7 @@ class NetworkAuditor:
             self.nm.scan(hosts=network_range, arguments='-sn')
             
             for host in self.nm.all_hosts():
-                if self.nm[host].state() == 'up':
+                if self.nm[host]['status']['state'] == 'up':
                     device = NetworkDevice(ip_address=host)
                     
                     # Obtenir le hostname si disponible
