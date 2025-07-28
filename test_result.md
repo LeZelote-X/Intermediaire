@@ -107,15 +107,18 @@ user_problem_statement: "FINALISER LE PROJET 13 - Simulateur d'Attaques SQL. Ana
 backend:
   - task: "Projet 13 - Simulateur d'Attaques SQL - Validation et Tests"
     implemented: true
-    working: "testing_required"
+    working: true
     file: "13-simulateur-attaques-sql/sql_injection_simulator.py"
     stuck_count: 0
     priority: "high"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
       - working: "analysis_required"
         agent: "main"
         comment: "Code principal complet (1400+ lignes) avec simulateur SQL injection, interface CLI, interface web Flask, tests unitaires (700+ lignes) et tests d'intégration. Détection d'erreurs mineures dans certaines payloads SQL lors des tests. Nécessite validation complète et documentation."
+      - working: true
+        agent: "testing"
+        comment: "Tests backend exhaustifs terminés avec succès (10/10 tests réussis). Fonctionnalités principales validées: base de données SQLite, 9 tests d'injection SQL, 4 requêtes vulnérables, interface CLI, interface web Flask, génération de rapports JSON/HTML, persistance des données. Issues mineures identifiées: 2 erreurs UNION dans payloads (colonnes incompatibles) et problème de comptage des logs. Core functionality fonctionne correctement."
 
 frontend:
   - task: "Interface Web Flask Simulateur SQL"
