@@ -615,7 +615,7 @@ class TestWordPressScanner:
         
         required_html_elements = [
             '<html>', '<head>', '<title>', '<body>', '<table>',
-            'WordPress', 'Vulnérabilités', 'Statistiques'
+            'WordPress', 'Vulnérabilités', 'Total Scans'
         ]
         
         for element in required_html_elements:
