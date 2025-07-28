@@ -2,7 +2,7 @@
 
 ## 📊 Vue d'ensemble des projets
 
-Ce roadmap suit la progression de 6 projets de sécurité informatique de niveau intermédiaire, couvrant l'analyse de logs, la cryptographie, l'administration système, la détection de phishing, l'audit WordPress et la sécurité réseau.
+Ce roadmap suit la progression de 7 projets de sécurité informatique de niveau intermédiaire, couvrant l'analyse de logs, la cryptographie, l'administration système, la détection de phishing, l'audit WordPress, la sécurité réseau et la simulation d'attaques SQL.
 
 ---
 
