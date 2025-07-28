@@ -105,36 +105,30 @@
 user_problem_statement: "FINALISER LE PROJET 13 - Simulateur d'Attaques SQL. Analyser l'état actuel du projet, corriger les problèmes détectés, effectuer des tests exhaustifs et générer la documentation complète. Le code principal semble complet avec 1400+ lignes, interface CLI, interface web Flask, mais nécessite validation finale et documentation."
 
 backend:
-  - task: "Scanner de Vulnérabilités WordPress - Tests Complets"
+  - task: "Projet 13 - Simulateur d'Attaques SQL - Validation et Tests"
     implemented: true
-    working: true
-    file: "11-scanner-vulnerabilites-wordpress/wp_scanner.py"
+    working: "testing_required"
+    file: "13-simulateur-attaques-sql/sql_injection_simulator.py"
     stuck_count: 0
     priority: "high"
-    needs_retesting: false
+    needs_retesting: true
     status_history:
-      - working: "testing_required"
+      - working: "analysis_required"
         agent: "main"
-        comment: "Code développé avec scanner complet WordPress (1400+ lignes), interface CLI et web, base de données SQLite. Nécessite tests exhaustifs pour validation."
-      - working: true
-        agent: "testing"
-        comment: "✅ TESTS EXHAUSTIFS RÉUSSIS - Toutes les fonctionnalités validées: 1) Détection WordPress Core (meta generator, CSS/JS, readme.html) ✅ 2) Énumération plugins (20 plugins communs, détection versions via readme.txt et PHP headers) ✅ 3) Énumération thèmes (13 thèmes communs, détection versions via style.css) ✅ 4) Vérification vulnérabilités (5 CVE d'exemple, calcul score de risque, niveaux SAFE/LOW/MEDIUM/HIGH/CRITICAL) ✅ 5) Tests sécurité (en-têtes HTTP, XML-RPC, directory listing, énumération utilisateurs) ✅ 6) Fichiers sensibles (22 fichiers définis, scan parallèle avec threading) ✅ 7) Interface CLI (options --url, --detailed, --output, --format, --stats, --web) ✅ 8) Base de données SQLite (4 tables, sauvegarde résultats, statistiques) ✅ 9) Performance threading (scan parallèle plugins/thèmes/fichiers, gestion timeouts) ✅ 10) Génération rapports (JSON/HTML, sauvegarde fichiers) ✅. Tests unitaires: 34/34 passés. Tests backend: 10/10 passés (100%). Scanner complètement fonctionnel et prêt pour production."
+        comment: "Code principal complet (1400+ lignes) avec simulateur SQL injection, interface CLI, interface web Flask, tests unitaires (700+ lignes) et tests d'intégration. Détection d'erreurs mineures dans certaines payloads SQL lors des tests. Nécessite validation complète et documentation."
 
 frontend:
-  - task: "Interface Web Scanner WordPress"
+  - task: "Interface Web Flask Simulateur SQL"
     implemented: true
-    working: "NA"
-    file: "11-scanner-vulnerabilites-wordpress/wp_scanner.py"
+    working: "testing_required"
+    file: "13-simulateur-attaques-sql/sql_injection_simulator.py"
     stuck_count: 0
     priority: "medium"
-    needs_retesting: false
+    needs_retesting: true
     status_history:
       - working: "testing_required"
         agent: "main"
-        comment: "Interface web Flask intégrée dans le scanner avec scan temps réel. Nécessite tests d'interface."
-      - working: "NA"
-        agent: "testing"
-        comment: "Interface web Flask intégrée avec routes / et /scan, HTML/CSS/JavaScript complet, formulaire de scan temps réel, affichage résultats avec niveaux de risque. Flask disponible et interface prête à être lancée. Tests frontend non effectués selon les instructions (limitation système)."
+        comment: "Interface web Flask complète intégrée dans le simulateur avec HTML/CSS/JavaScript, onglets multiples (simulation, test manuel, apprentissage, rapports), endpoints API pour simulation et test manuel. Nécessite validation fonctionnelle."
 
 metadata:
   created_by: "main_agent"
