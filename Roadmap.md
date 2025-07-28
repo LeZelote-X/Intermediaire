@@ -176,7 +176,8 @@ Ce roadmap suit la progression de 6 projets de sécurité informatique de niveau
 - ✅ **TERMINÉ** : Développement du projet 08-api-hashage-chiffrement
 - ✅ **TERMINÉ** : Développement du projet 09-scripts-administration (Score: 95/100)
 - ✅ **TERMINÉ** : Développement du projet 10-detecteur-phishing (Score: 94/100)
-- 🔄 **EN COURS** : Développement du projet 11-scanner-vulnerabilites-wordpress
+- ✅ **TERMINÉ** : Développement du projet 11-scanner-vulnerabilites-wordpress (Score: 98/100)
+- 🔄 **EN COURS** : Développement du projet 12-auditeur-securite-reseau
 
 ---
 
