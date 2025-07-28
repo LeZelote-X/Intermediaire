@@ -194,4 +194,4 @@ Au travers de ces projets, les compétences suivantes seront développées :
 
 ---
 
-*Dernière mise à jour : 28 Juillet 2025 - Projet 10 (Détecteur de Phishing) terminé avec succès*
+*Dernière mise à jour : 28 Juillet 2025 - Projet 11 (Scanner WordPress) terminé avec succès (Score: 98/100) - Démarrage Projet 12 (Auditeur Sécurité Réseau)*
