@@ -6,8 +6,8 @@ Analyseur de Logs de Sécurité
 Outil d'analyse des logs système pour détecter les anomalies de sécurité,
 analyser les tentatives d'intrusion et générer des rapports détaillés.
 
-Auteur: Assistant IA
-Date: Juillet 2025
+Auteur: Jean Yves (LeZelote)
+Date: Mai 2025
 Version: 1.0
 """
 
