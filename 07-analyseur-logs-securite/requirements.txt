@@ -1,0 +1,106 @@
+# Requirements pour l'Analyseur de Logs de Sécurité
+# ====================================================
+
+# Analyse de données et manipulation
+pandas>=2.0.0                  # Manipulation et analyse de données
+matplotlib>=3.7.0              # Génération de graphiques
+seaborn>=0.12.0                # Visualisations statistiques avancées
+
+# Modules Python standard utilisés:
+# - re : expressions régulières pour parsing des logs
+# - json : export/import de configurations et rapports
+# - csv : export de rapports CSV
+# - argparse : interface ligne de commande
+# - smtplib : envoi d'alertes par email
+# - email : construction des messages email
+# - datetime : gestion des dates et timestamps
+# - pathlib : manipulation des chemins de fichiers
+# - collections : structures de données (defaultdict, Counter)
+# - os : opérations système
+# - typing : annotations de types
+
+# Version Python recommandée: 3.8+
+
+# Installation:
+# pip install -r requirements.txt
+
+# Dépendances optionnelles pour fonctionnalités avancées:
+
+# Géolocalisation des IPs
+# geoip2>=4.7.0                # Géolocalisation des adresses IP
+# maxminddb>=2.2.0             # Base de données MaxMind GeoIP
+
+# Analyse avancée
+# scikit-learn>=1.3.0          # Machine learning pour détection d'anomalies
+# numpy>=1.24.0                # Calculs numériques avancés
+
+# Interface graphique (optionnel)
+# tkinter : interface graphique (inclus avec Python)
+# streamlit>=1.25.0            # Interface web interactive
+
+# Notifications avancées
+# plyer>=2.1.0                 # Notifications système multiplateformes
+# slack-sdk>=3.21.0            # Notifications Slack
+
+# Performance et monitoring
+# psutil>=5.9.0                # Monitoring système
+# watchdog>=3.0.0              # Surveillance de fichiers en temps réel
+
+# Export avancé
+# xlsxwriter>=3.1.2            # Export Excel
+# reportlab>=4.0.4             # Génération de PDFs
+
+# Notes d'installation:
+
+# Linux (Ubuntu/Debian):
+# sudo apt-get install python3-dev python3-pip
+# pip install -r requirements.txt
+
+# macOS:
+# brew install python3
+# pip3 install -r requirements.txt
+
+# Windows:
+# Télécharger Python depuis python.org
+# pip install -r requirements.txt
+
+# Pour l'analyse de gros volumes de logs:
+# - Considérez l'utilisation de pandas avec chunks
+# - Activez la compression pour les rapports
+# - Utilisez des bases de données comme SQLite pour les gros datasets
+
+# Sécurité:
+# - Ne stockez jamais les mots de passe email en dur
+# - Utilisez des variables d'environnement pour les configurations sensibles
+# - Chiffrez les fichiers de configuration email
+# - Limitez les permissions sur les fichiers de logs
+
+# Performance:
+# - pandas et matplotlib peuvent consommer beaucoup de mémoire
+# - Pour des logs volumineux (>1GB), utilisez le traitement par chunks
+# - Les expressions régulières complexes peuvent ralentir l'analyse
+# - Considérez multiprocessing pour des analyses parallèles
+
+# Formats de logs supportés:
+# - Apache Combined Log Format
+# - Apache Common Log Format  
+# - Nginx Access Logs
+# - SSH Auth Logs (syslog format)
+# - Sudo Logs
+# - Formats personnalisés via regex
+
+# Types d'attaques détectées:
+# - SQL Injection
+# - Cross-Site Scripting (XSS)
+# - Local/Remote File Inclusion (LFI/RFI)
+# - Brute Force Attacks
+# - Shell Injection
+# - Tool Scanning (Nikto, SQLMap, Nmap, etc.)
+# - Directory Traversal
+# - Suspicious User-Agents
+
+# Alertes et notifications:
+# - Email SMTP
+# - Webhooks (optionnel avec requests)
+# - Notifications desktop (optionnel avec plyer)
+# - Logs système (syslog)

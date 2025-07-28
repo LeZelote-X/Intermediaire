@@ -1,0 +1,19 @@
+{
+  "_comment": "Configuration d'exemple pour les alertes email",
+  "_instructions": "Copiez ce fichier vers email_config.json et remplissez vos informations",
+  
+  "smtp_server": "smtp.gmail.com",
+  "port": 587,
+  "username": "votre.email@gmail.com",
+  "password": "votre_mot_de_passe_ou_app_password",
+  "to_email": "admin@exemple.com",
+  
+  "_notes": {
+    "gmail": "Utilisez un App Password au lieu de votre mot de passe principal",
+    "outlook": "smtp-mail.outlook.com:587",
+    "yahoo": "smtp.mail.yahoo.com:587",
+    "securite": "Ne committez jamais ce fichier avec de vraies informations"
+  },
+  
+  "_exemple_utilisation": "python log_analyzer.py -f access.log --email-alert --email-config config/email_config.json"
+}
