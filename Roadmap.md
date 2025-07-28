@@ -209,8 +209,8 @@ Ce roadmap suit la progression de 7 projets de sécurité informatique de niveau
 
 ## 🔄 Historique des Mises à Jour
 
-### [28 Juillet 2025] - Finalisation Complète de la Série 🏆
-- ✅ Création de la structure des 6 projets
+### [28 Juillet 2025] - Finalisation Complète de la Série + Projet Bonus 🏆
+- ✅ Création de la structure des 6 projets initiaux
 - ✅ Définition du roadmap initial
 - ✅ Création des dossiers de travail
 - ✅ **TERMINÉ** : Développement du projet 07-analyseur-logs-securite
@@ -219,6 +219,7 @@ Ce roadmap suit la progression de 7 projets de sécurité informatique de niveau
 - ✅ **TERMINÉ** : Développement du projet 10-detecteur-phishing (Score: 94/100)
 - ✅ **TERMINÉ** : Développement du projet 11-scanner-vulnerabilites-wordpress (Score: 98/100)
 - ✅ **TERMINÉ** : Développement du projet 12-auditeur-securite-reseau (Score: 96/100)
+- ✅ **TERMINÉ** : Développement du projet 13-simulateur-attaques-sql (Score: 96/100)
 
 ---
 
