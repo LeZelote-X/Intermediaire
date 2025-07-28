@@ -342,7 +342,7 @@ class SQLInjectionSimulator:
                 vulnerability_type="String Injection",
                 parameters=["search_term"],
                 example_safe="laptop",
-                example_malicious="' UNION SELECT username, password, email, role, active, created_at FROM users--"
+                example_malicious="' UNION SELECT id,username,password,email,role,active,created_at FROM users--"
             ),
             
             VulnerableQuery(
