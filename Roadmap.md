@@ -139,17 +139,21 @@ Ce roadmap suit la progression de 6 projets de sécurité informatique de niveau
 - **Objectifs d'apprentissage**: Sécurité CMS, audit web, détection vulnérabilités ✅
 
 ### 12. Auditeur de Sécurité Réseau 🌐
-- **Statut**: ⏳ **EN ATTENTE**
-- **Technologies**: Python, Nmap, Subprocess, Requests
+- **Statut**: 🔄 **EN DÉVELOPPEMENT**
+- **Technologies**: Python, Nmap, Subprocess, Requests, SQLite, Threading
 - **Niveau**: Intermédiaire
 - **Temps estimé**: 2 semaines
 - **Fonctionnalités prévues**:
-  - Scan des équipements réseau
-  - Test des mots de passe par défaut
-  - Vérification des services
-  - Rapport de conformité
-  - Recommandations
-- **Objectifs d'apprentissage**: Sécurité réseau, audit
+  - Scan des équipements réseau avec Nmap
+  - Test des mots de passe par défaut sur services communs
+  - Vérification des services vulnérables (SSH, FTP, HTTP, etc.)
+  - Détection de configurations non sécurisées
+  - Audit des ports ouverts et services exposés
+  - Rapport de conformité sécurité réseau
+  - Interface CLI et web pour l'audit
+  - Base de données des équipements et vulnérabilités
+  - Recommandations automatiques de sécurisation
+- **Objectifs d'apprentissage**: Sécurité réseau, audit infrastructure, tests de pénétration
 
 ---
 
