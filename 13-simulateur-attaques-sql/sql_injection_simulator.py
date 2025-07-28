@@ -259,10 +259,10 @@ class SQLInjectionSimulator:
                 test_id="inter_001",
                 name="Injection Time-based blind",
                 description="Test d'injection aveugle basée sur le temps",
-                payload="'; WAITFOR DELAY '00:00:05'--",
+                payload="' AND (SELECT COUNT(*) FROM sqlite_master) > 0--",
                 category="Blind SQL Injection",
                 difficulty="Intermédiaire",
-                expected_behavior="Délai de 5 secondes dans la réponse"
+                expected_behavior="Détection basée sur le temps de réponse"
             ),
             
             SQLInjectionTest(
