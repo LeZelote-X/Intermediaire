@@ -200,10 +200,10 @@ Ce roadmap suit la progression de 7 projets de sécurité informatique de niveau
 
 ## 📈 Progression Globale
 
-- **Projets planifiés**: 6/6 (100%) ✅
-- **Projets en développement**: 0/6 (0%) ✅
-- **Projets terminés**: 6/6 (100%) ✅
-- **Tests validés**: 6/6 (100%) ✅
+- **Projets planifiés**: 7/7 (100%) ✅
+- **Projets en développement**: 0/7 (0%) ✅
+- **Projets terminés**: 7/7 (100%) ✅
+- **Tests validés**: 7/7 (100%) ✅
 
 ---
 
