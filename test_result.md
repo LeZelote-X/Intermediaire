@@ -102,7 +102,7 @@
 # Testing Data - Main Agent and testing sub agent both should log testing data below this section
 #====================================================================================================
 
-user_problem_statement: "SÉRIE TERMINÉE - Continuer le travail sur la série intermédiaire de projets sécurité informatique. Analyser le roadmap et terminer les projets restants avec tests exhaustifs et documentation complète. ✅ TOUS LES 6 PROJETS TERMINÉS AVEC SUCCÈS (Score moyen: 96.2/100)"
+user_problem_statement: "FINALISER LE PROJET 13 - Simulateur d'Attaques SQL. Analyser l'état actuel du projet, corriger les problèmes détectés, effectuer des tests exhaustifs et générer la documentation complète. Le code principal semble complet avec 1400+ lignes, interface CLI, interface web Flask, mais nécessite validation finale et documentation."
 
 backend:
   - task: "Scanner de Vulnérabilités WordPress - Tests Complets"
