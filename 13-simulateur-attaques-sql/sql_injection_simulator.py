@@ -238,7 +238,7 @@ class SQLInjectionSimulator:
                 test_id="basic_002",
                 name="Injection Union basique",
                 description="Test d'injection UNION pour extraire des données",
-                payload="' UNION SELECT username, password FROM users--",
+                payload="' UNION SELECT username, password, email, role, active, created_at, id FROM users--",
                 category="Data Extraction",
                 difficulty="Débutant",
                 expected_behavior="Expose les mots de passe des utilisateurs"
