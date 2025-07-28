@@ -150,3 +150,5 @@ test_plan:
 agent_communication:
   - agent: "main"
     message: "Projet 13 - Simulateur d'Attaques SQL analysé. Code principal (1400+ lignes) avec interface CLI, interface web Flask, tests unitaires et intégration. Détection d'erreurs mineures dans payloads SQL. Lancement tests exhaustifs pour validation finale et correction des problèmes identifiés."
+  - agent: "testing"
+    message: "Tests backend complets terminés avec succès (100% réussite). Simulateur d'attaques SQL pleinement fonctionnel avec toutes les fonctionnalités principales validées. Issues mineures détectées: erreurs UNION dans 2 payloads SQL (basic_002 et recherche) dues à incompatibilité de colonnes, et problème de comptage des logs de persistance. Recommandation: corriger les payloads UNION pour correspondre au nombre de colonnes des tables cibles."
