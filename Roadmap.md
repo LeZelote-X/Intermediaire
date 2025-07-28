@@ -236,4 +236,4 @@ Au travers de ces projets, les compétences suivantes seront développées :
 
 ---
 
-*Dernière mise à jour : 28 Juillet 2025 - **SÉRIE COMPLÈTE** - Tous les 6 projets terminés avec succès (Scores moyens: 96.2/100) - Objectifs d'apprentissage atteints*
+*Dernière mise à jour : 28 Juillet 2025 - **SÉRIE COMPLÈTE ÉTENDUE** - Tous les 7 projets terminés avec succès (Score moyen: 96.1/100) - Objectifs d'apprentissage dépassés*
